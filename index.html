@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title> Happiest 16th Birthday, ZAARAAAAAAAAAAAAAAAAAAAAAAAAA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================================
+   BASIC
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+
+    background:
+    linear-gradient(
+        -45deg,
+        #e8d5ff,
+        #c8a9ff,
+        #b8b8ff,
+        #d8bbff
+    );
+
+    background-size:400% 400%;
+
+    animation:bg 15s ease infinite;
+
+    color:white;
+
+    overflow-x:hidden;
+}
+
+@keyframes bg{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+
+/* =========================================
+   OPENING SCREEN
+========================================= */
+
+.opening{
+
+    position:fixed;
+
+    width:100%;
+    height:100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #9d7cff,
+        #c8a9ff,
+        #8f73e8
+    );
+
+    z-index:9999;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    transition:
+    opacity 1s ease,
+    visibility 1s ease;
+}
+
+.opening.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+}
+
+.opening h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:clamp(3rem,8vw,6rem);
+
+    margin-bottom:10px;
+}
+
+.opening p{
+
+    margin-bottom:35px;
+
+    opacity:.9;
+}
+
+
+/* GIFT */
+
+.gift{
+
+    font-size:100px;
+
+    cursor:pointer;
+
+    animation:
+    giftBounce 1.5s infinite;
+
+    transition:.4s;
+}
+
+.gift:hover{
+
+    transform:scale(1.2);
+}
+
+@keyframes giftBounce{
+
+    0%,100%{
+        transform:translateY(0) rotate(0);
+    }
+
+    30%{
+        transform:translateY(-15px) rotate(-5deg);
+    }
+
+    60%{
+        transform:translateY(0) rotate(5deg);
+    }
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px 20px;
+}
+
+.hero h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:clamp(4rem,10vw,7rem);
+
+    text-shadow:
+    0 0 20px rgba(255,255,255,.4);
+
+    animation:fadeUp 1.5s ease;
+}
+
+.hero p{
+
+    margin-top:15px;
+
+    font-size:1.2rem;
+
+    line-height:1.8;
+}
+
+.btn{
+
+    margin-top:35px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#8e5cff;
+
+    font-size:1rem;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    box-shadow:
+    0 10px 30px rgba(80,40,150,.2);
+}
+
+.btn:hover{
+
+    transform:
+    translateY(-4px)
+    scale(1.05);
+
+    box-shadow:
+    0 15px 40px rgba(80,40,150,.3);
+}
+
+
+/* =========================================
+   GENERAL SECTION
+========================================= */
+
+.section{
+
+    min-height:80vh;
+
+    padding:100px 20px;
+
+    text-align:center;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+}
+
+.section-title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:clamp(3.5rem,8vw,5rem);
+
+    margin-bottom:40px;
+}
+
+
+/
+
+.birthday-now{
+
+    display:none;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:clamp(3rem,7vw,5rem);
+
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+
+    50%{
+        transform:scale(1.08);
+    }
+}
+
+
+/* =========================================
+   ENVELOPE
+========================================= */
+
+.envelope-wrapper{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-bottom:40px;
+}
+
+.envelope{
+
+    width:280px;
+
+    height:180px;
+
+    background:#f1e9ff;
+
+    position:relative;
+
+    cursor:pointer;
+
+    border-radius:8px;
+
+    box-shadow:
+    0 20px 50px rgba(70,40,120,.25);
+
+    transition:.5s;
+}
+
+.envelope:hover{
+
+    transform:
+    translateY(-8px);
+}
+
+.envelope::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    border-left:140px solid transparent;
+
+    border-right:140px solid transparent;
+
+    border-top:100px solid #d4bbff;
+
+    transform-origin:top;
+
+    transition:.7s;
+
+    z-index:3;
+}
+
+.envelope.open::before{
+
+    transform:
+    rotateX(180deg);
+
+    z-index:0;
+}
+
+.heart{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    font-size:45px;
+
+    z-index:4;
+
+    transition:.5s;
+}
+
+.envelope.open .heart{
+
+    opacity:0;
+}
+
+
+/* LETTER */
+
+.letter{
+
+    max-width:800px;
+
+    margin:auto;
+
+    background:
+    rgba(255,255,255,.17);
+
+    backdrop-filter:blur(18px);
+
+    padding:45px;
+
+    border-radius:30px;
+
+    line-height:2;
+
+    border:
+    1px solid rgba(255,255,255,.25);
+
+    box-shadow:
+    0 20px 60px rgba(80,40,150,.15);
+
+    opacity:0;
+
+    transform:
+    translateY(40px);
+
+    max-height:0;
+
+    overflow:hidden;
+
+    transition:
+    opacity 1s ease,
+    transform 1s ease,
+    max-height 2s ease;
+}
+
+.letter.show{
+
+    opacity:1;
+
+    transform:
+    translateY(0);
+
+    max-height:2000px;
+}
+
+
+/* =========================================
+   16 THINGS
+========================================= */
+
+.reasons{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+}
+
+.reason{
+
+    min-height:150px;
+
+    padding:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    rgba(255,255,255,.16);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    border:
+    1px solid rgba(255,255,255,.2);
+
+    transition:.4s;
+
+    cursor:pointer;
+}
+
+.reason:hover{
+
+    transform:
+    translateY(-8px)
+    rotate(-1deg);
+
+    background:
+    rgba(255,255,255,.25);
+}
+
+.reason-number{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:2.5rem;
+
+    display:block;
+
+    margin-bottom:5px;
+}
+
+
+/* =========================================
+   CAKE
+========================================= */
+
+.cake-area{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:50px 20px;
+}
+
+.cake-area h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:clamp(3.5rem,8vw,5rem);
+
+    margin-bottom:10px;
+}
+
+.cake-area p{
+
+    margin-bottom:60px;
+}
+
+.cake{
+
+    position:relative;
+
+    width:300px;
+
+    height:230px;
+}
+
+.layer{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    border-radius:
+    15px 15px 25px 25px;
+
+    box-shadow:
+    inset 0 -10px 20px rgba(80,40,120,.1);
+}
+
+.layer1{
+
+    width:300px;
+    height:80px;
+
+    bottom:0;
+
+    background:#c9a8ff;
+}
+
+.layer2{
+
+    width:240px;
+    height:75px;
+
+    bottom:70px;
+
+    background:#dbc7ff;
+}
+
+.layer3{
+
+    width:180px;
+    height:70px;
+
+    bottom:135px;
+
+    background:#eee5ff;
+}
+
+
+/* CANDLES */
+
+.candles{
+
+    position:absolute;
+
+    width:160px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    top:-10px;
+
+    display:flex;
+
+    justify-content:
+    space-around;
+
+    z-index:5;
+}
+
+.candle{
+
+    width:12px;
+
+    height:55px;
+
+    background:
+    repeating-linear-gradient(
+        45deg,
+        white 0 6px,
+        #b58cff 6px 12px
+    );
+
+    position:relative;
+
+    cursor:pointer;
+
+    border-radius:4px;
+}
+
+.flame{
+
+    width:16px;
+
+    height:25px;
+
+    position:absolute;
+
+    top:-27px;
+
+    left:-2px;
+
+    background:#fff3a0;
+
+    border-radius:
+    50% 50% 50% 50%;
+
+    box-shadow:
+    0 0 15px #fff,
+    0 0 30px #ffd900;
+
+    animation:
+    flameMove .5s infinite alternate;
+
+    transition:.5s;
+}
+
+.flame.off{
+
+    opacity:0;
+
+    transform:
+    scale(0);
+}
+
+@keyframes flameMove{
+
+    from{
+        transform:
+        rotate(-5deg)
+        scale(1);
+    }
+
+    to{
+        transform:
+        rotate(5deg)
+        scale(.9);
+    }
+}
+
+.cake-message{
+
+    margin-top:50px;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:3rem;
+
+    opacity:0;
+
+    transform:scale(.5);
+
+    transition:.7s;
+}
+
+.cake-message.show{
+
+    opacity:1;
+
+    transform:scale(1);
+}
+
+
+/* =========================================
+   FINAL
+========================================= */
+
+.final{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+.final h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:clamp(4rem,9vw,7rem);
+
+    text-shadow:
+    0 0 25px rgba(255,255,255,.5);
+}
+
+.final p{
+
+    font-size:1.2rem;
+
+    margin-top:20px;
+
+    line-height:2;
+}
+
+
+/* =========================================
+   FLOATING STARS
+========================================= */
+
+.star{
+
+    position:fixed;
+
+    color:white;
+
+    pointer-events:none;
+
+    animation:
+    floatStar linear infinite;
+
+    opacity:.65;
+
+    z-index:-1;
+}
+
+@keyframes floatStar{
+
+    from{
+        transform:
+        translateY(110vh)
+        rotate(0deg);
+    }
+
+    to{
+        transform:
+        translateY(-100px)
+        rotate(360deg);
+    }
+}
+
+
+/* =========================================
+   CURSOR SPARKLE
+========================================= */
+
+.sparkle{
+
+    position:fixed;
+
+    pointer-events:none;
+
+    z-index:999;
+
+    animation:
+    sparkleFade .8s forwards;
+}
+
+@keyframes sparkleFade{
+
+    from{
+
+        opacity:1;
+
+        transform:
+        scale(1)
+        translateY(0);
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:
+        scale(0)
+        translateY(-30px);
+    }
+}
+
+
+/* =========================================
+   CONFETTI
+========================================= */
+
+.confetti{
+
+    position:fixed;
+
+    width:10px;
+
+    height:15px;
+
+    top:-20px;
+
+    z-index:9998;
+
+    pointer-events:none;
+
+    animation:
+    confettiFall linear forwards;
+}
+
+@keyframes confettiFall{
+
+    to{
+
+        transform:
+        translateY(110vh)
+        rotate(720deg);
+    }
+}
+
+
+/* =========================================
+   FADE ANIMATION
+========================================= */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(40px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media(max-width:768px){
+
+    .section{
+
+        padding:
+        80px 15px;
+    }
+
+    .letter{
+
+        padding:
+        30px 22px;
+
+        font-size:.95rem;
+    }
+
+    .time-box{
+
+        width:100px;
+
+        padding:
+        20px 5px;
+    }
+
+    .time-box span{
+
+        font-size:2rem;
+    }
+
+    .cake{
+
+        transform:
+        scale(.85);
+    }
+
+    .reasons{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+        gap:12px;
+    }
+
+    .reason{
+
+        padding:15px;
+
+        font-size:.85rem;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     OPENING GIFT
+========================================= -->
+
+<div class="opening" id="opening">
+
+    <h2>A little surprise for you...</h2>
+
+    <p>
+        Click the gift 🎀
+    </p>
+
+    <div class="gift"
+         onclick="openGift()">
+
+        🎁
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================
+     HERO
+========================================= -->
+
+<section class="hero">
+
+    <h1>
+        Happy Birthday, Zaaraaaaaaaaaaaaaaaaaaaaaa
+    </h1>
+
+    <p>
+        15 July 2010 ✨
+        <br>
+        A day the world got a little brighter.
+    </p>
+
+   <button
+    class="btn"
+    onclick="
+    document
+    .getElementById('letterSection')
+    .scrollIntoView({behavior:'smooth'})
+    ">
+
+    Open Your Surprise ✨
+
+</button>
+ 
+
+</section>
+
+
+
+
+
+
+
+<!-- =========================================
+     LETTER
+========================================= -->
+
+<section
+    class="section"
+    id="letterSection">
+
+    <h2 class="section-title">
+        A Letter For Youuuuuuuuuu :D
+    </h2>
+
+
+    <p style="margin-bottom:35px;">
+
+        Click the envelope
+
+    </p>
+
+
+    <div class="envelope-wrapper">
+
+        <div
+            class="envelope"
+            id="envelope"
+            onclick="openLetter()">
+
+            <div class="heart">
+                💜
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div
+        class="letter"
+        id="letter">
+
+        Happy 16th Birthday, Zaara 🎂✨
+
+        <br><br>
+
+        Assalamualaikum,
+
+        <br><br>
+
+        I wanted to make something a little different
+        this year, so I made this small corner of the
+        internet just for you.
+
+        <br><br>
+
+        Thank you for all the laughs,
+        the conversations,
+        the memories,
+        and for simply being such an amazing person.
+
+        <br><br>
+
+        You have a way of making ordinary days feel
+        special, and I'm genuinely grateful to have
+        you in my life.
+
+        <br><br>
+
+        I hope this year brings you happiness,
+        success, beautiful memories, and everything
+        you've been wishing for... Inshallah.
+
+        <br><br>
+
+        Never stop being the wonderful person you are.
+        andddd yeah thats everything
+         
+        party bhi hona mekuuuuuuu
+        
+
+        <br><br>
+
+        AGAIN HAPPIEST BIRTHDAYYYY
+        STOOOPIDDDD 😭💜
+
+        <br><br>
+
+        — Umraan ✨
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     16 THINGS
+========================================= -->
+
+<section class="section">
+
+    <h2 class="section-title">
+
+        16 Little Things For Your 16th 
+
+    </h2>
+
+
+    <div class="reasons">
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">1</span>
+                Your smile can make an ordinary day better 
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">2</span>
+                You're genuinely fun to talk to
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">3</span>
+                You somehow make conversations memorable
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">4</span>
+                Your laugh is contagious 😭
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">5</span>
+                You make simple moments feel special
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">6</span>
+                You're stronger than you realize
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">7</span>
+                You deserve every good thing coming your way
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">8</span>
+                You're incredibly paagal
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">9</span>
+                You're one of a kind
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">10</span>
+                You're effortlessly funny
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">11</span>
+                You make people around you happier
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">12</span>
+                You're someone worth celebrating 
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">13</span>
+                You make memories worth remembering
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">14</span>
+                You deserve an amazing year ahead
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">15</span>
+                The world is brighter with you in it ✨
+            </div>
+        </div>
+
+
+        <div class="reason">
+            <div>
+                <span class="reason-number">16</span>
+                Because you're Zaara, obviously STOOOPIDDDD 😭💜
+            </div>
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     CAKE
+========================================= -->
+
+<section class="cake-area">
+
+    <h2>
+        Make A Wishhhh
+    </h2>
+
+    <p>
+        Click all the candle flames to blow them out ✨
+    </p>
+
+
+    <div class="cake">
+
+
+        <div class="candles">
+
+
+            <div class="candle">
+
+                <div
+                    class="flame"
+                    onclick="blowCandle(this)">
+                </div>
+
+            </div>
+
+
+            <div class="candle">
+
+                <div
+                    class="flame"
+                    onclick="blowCandle(this)">
+                </div>
+
+            </div>
+
+
+            <div class="candle">
+
+                <div
+                    class="flame"
+                    onclick="blowCandle(this)">
+                </div>
+
+            </div>
+
+
+            <div class="candle">
+
+                <div
+                    class="flame"
+                    onclick="blowCandle(this)">
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="layer layer3"></div>
+
+        <div class="layer layer2"></div>
+
+        <div class="layer layer1"></div>
+
+
+    </div>
+
+
+    <div
+        class="cake-message"
+        id="cakeMessage">
+
+        May every wish come true, Inshallah 💜✨
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     FINAL
+========================================= -->
+
+<section class="final">
+
+    <h1>
+        Have The Happiest Birthday Ever 🎂
+    </h1>
+
+    <p>
+
+        You deserve all the happiness
+        in the world.
+
+        <br><br>
+
+        Happy 16th Birthday, Zaara ✨💜
+
+        <br><br>
+
+        — Umraan siddiqui
+
+    </p>
+
+</section>
+
+
+
+<script>
+
+
+/* =========================================
+   OPEN GIFT
+========================================= */
+
+function openGift(){
+
+    document
+    .getElementById("opening")
+    .classList
+    .add("hide");
+
+    createConfetti(100);
+}
+
+
+
+
+
+/* =========================================
+   OPEN LETTER
+========================================= */
+
+let letterOpened = false;
+
+
+function openLetter(){
+
+    if(letterOpened){
+        return;
+    }
+
+
+    letterOpened = true;
+
+
+    document
+    .getElementById("envelope")
+    .classList
+    .add("open");
+
+
+    setTimeout(function(){
+
+        document
+        .getElementById("letter")
+        .classList
+        .add("show");
+
+    },600);
+
+}
+
+
+
+/* =========================================
+   CAKE CANDLES
+========================================= */
+
+function blowCandle(flame){
+
+    flame.classList.add("off");
+
+
+    const flames =
+    document.querySelectorAll(".flame");
+
+
+    const offFlames =
+    document.querySelectorAll(".flame.off");
+
+
+    if(
+        flames.length ===
+        offFlames.length
+    ){
+
+        setTimeout(function(){
+
+            document
+            .getElementById("cakeMessage")
+            .classList
+            .add("show");
+
+
+            createConfetti(150);
+
+        },500);
+
+    }
+
+}
+
+
+
+/* =========================================
+   FLOATING STARS
+========================================= */
+
+for(let i = 0; i < 50; i++){
+
+    const star =
+    document.createElement("div");
+
+
+    star.innerHTML = "✦";
+
+
+    star.classList.add("star");
+
+
+    star.style.left =
+    Math.random() * 100 + "%";
+
+
+    star.style.fontSize =
+    Math.random() * 14 + 8 + "px";
+
+
+    star.style.animationDuration =
+    Math.random() * 10 + 8 + "s";
+
+
+    star.style.animationDelay =
+    Math.random() * 10 + "s";
+
+
+    document.body.appendChild(star);
+
+}
+
+
+
+/* =========================================
+   CURSOR SPARKLES
+========================================= */
+
+document.addEventListener(
+    "mousemove",
+    function(event){
+
+        if(Math.random() > 0.7){
+
+            const sparkle =
+            document.createElement("div");
+
+
+            sparkle.innerHTML = "✦";
+
+
+            sparkle.classList.add("sparkle");
+
+
+            sparkle.style.left =
+            event.clientX + "px";
+
+
+            sparkle.style.top =
+            event.clientY + "px";
+
+
+            sparkle.style.fontSize =
+            Math.random() * 10 + 8 + "px";
+
+
+            document.body.appendChild(sparkle);
+
+
+            setTimeout(function(){
+
+                sparkle.remove();
+
+            },800);
+
+        }
+
+    }
+);
+
+
+
+/* =========================================
+   CONFETTI
+========================================= */
+
+function createConfetti(amount){
+
+    const colors = [
+
+        "#ffffff",
+
+        "#d8bbff",
+
+        "#a77bff",
+
+        "#ffd6ff",
+
+        "#fff0a8"
+
+    ];
+
+
+    for(let i = 0; i < amount; i++){
+
+        const confetti =
+        document.createElement("div");
+
+
+        confetti.classList.add("confetti");
+
+
+        confetti.style.left =
+        Math.random() * 100 + "vw";
+
+
+        confetti.style.background =
+        colors[
+            Math.floor(
+                Math.random() *
+                colors.length
+            )
+        ];
+
+
+        confetti.style.animationDuration =
+        Math.random() * 3 + 3 + "s";
+
+
+        confetti.style.animationDelay =
+        Math.random() * 2 + "s";
+
+
+        document.body.appendChild(confetti);
+
+
+        setTimeout(function(){
+
+            confetti.remove();
+
+        },7000);
+
+    }
+
+}
+
+
+</script>
+
+</body>
+</html>
